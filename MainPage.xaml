@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="PrimerParcial.MainPage"
+    BackgroundColor="#F8F4FF">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="15">
+
+            <!-- Titulo -->
+            <Label 
+                Text="Formulario de Estudiante"
+                FontSize="26"
+                FontAttributes="Bold"
+                TextColor="#5B3E96"
+                HorizontalOptions="Center"/>
+
+            <Frame 
+                BackgroundColor="White"
+                CornerRadius="20"
+                Padding="20"
+                HasShadow="True">
+
+                <VerticalStackLayout Spacing="12">
+
+                    <!-- Matricula -->
+                    <Label Text="Matrícula" TextColor="#5B3E96"/>
+                    <Entry Placeholder="Ingrese su matrícula"/>
+
+                    <!-- Nombre -->
+                    <Label Text="Nombre" TextColor="#5B3E96"/>
+                    <Entry Placeholder="Ingrese su nombre"/>
+
+                    <!-- Apellidos -->
+                    <Label Text="Apellidos" TextColor="#5B3E96"/>
+                    <Entry Placeholder="Ingrese sus apellidos"/>
+
+                    <!-- Carrera -->
+                    <Label Text="Carrera" TextColor="#5B3E96"/>
+                    <Picker Title="Seleccione su carrera">
+                        <Picker.Items>
+                            <x:String>Ingeniería en Sistemas</x:String>
+                            <x:String>Administración</x:String>
+                            <x:String>Contabilidad</x:String>
+                            <x:String>Derecho</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <!-- Fecha -->
+                    <Label Text="Fecha de Nacimiento" TextColor="#5B3E96"/>
+                    <DatePicker/>
+
+                    <!-- Sexo -->
+                    <Label Text="Sexo" TextColor="#5B3E96"/>
+
+                    <HorizontalStackLayout>
+                        <RadioButton Content="Femenino"/>
+                        <RadioButton Content="Masculino"/>
+                    </HorizontalStackLayout>
+
+                    <!-- Botones -->
+                    <HorizontalStackLayout 
+                        Spacing="15"
+                        HorizontalOptions="Center">
+
+                        <Button 
+                            Text="Aceptar"
+                            BackgroundColor="#7B5CD6"
+                            TextColor="White"
+                            CornerRadius="12"
+                            WidthRequest="120"/>
+
+                        <Button 
+                            Text="Salir"
+                            BackgroundColor="#E4D9FF"
+                            TextColor="#5B3E96"
+                            CornerRadius="12"
+                            WidthRequest="120"/>
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
